@@ -1,0 +1,13 @@
+group,metric,definition,red,amber,green,this_month,last_month,change,notes
+showing up,weekly active members (WAM),members who sent a message or reaction in the last 7 days,falling 3 months in a row,flat,growing,,,,
+showing up,engagement rate,WAM / total members,below 5%,5-15%,above 15%,,,,announcement-style groups run lower; compare with your own past months
+showing up,conversation depth,% of messages that get a reply from someone else (sample 100),below 20%,20-40%,above 40%,,,,
+sticking,activation rate,% of new joiners who post or react in their first 7 days,below 10%,10-25%,above 25%,,,,
+sticking,week-4 retention,% of new joiners still active 4 weeks later,below 10%,10-25%,above 25%,,,,track giveaway/airdrop joiners separately
+sticking,monthly leave rate,members who left / members at start of month,above 8%,4-8%,below 4%,,,,a one-off spike after big news is normal
+healthy,median first response time,middle value of time to first reply (sample 20 questions),over 60 min,15-60 min,under 15 min,,,,count member replies too
+healthy,questions answered within 24h,% of sampled questions with a useful answer in 24h,below 70%,70-90%,above 90%,,,,"""DM support"" does not count as an answer"
+healthy,spam and scam removal rate,removed spam or scam messages / total messages,above 5%,1-5%,below 1%,,,,spot-check a busy day by hand
+healthy,mod load,weekly active members per active moderator,above 1500,500-1500,below 500,,,,
+business,community-sourced sign-ups,sign-ups from links with utm_medium=community,falling 3 months in a row,flat,growing,,,,also track KYC and first deposit from these
+business,event turnout rate,attendees / registrations,below 25%,25-45%,above 45%,,,,
