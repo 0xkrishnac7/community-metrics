@@ -14,6 +14,8 @@ this repo gives you the numbers that matter instead, and a scorecard to track th
 |---|---|
 | [metrics.md](metrics.md) | what each metric means, how to measure it, and the traps to avoid |
 | [community-health-scorecard.csv](community-health-scorecard.csv) | a monthly scorecard: 12 metrics, red / amber / green ranges, this month vs last month |
+| [monthly-report-template.md](monthly-report-template.md) | a one-page monthly report, with a filled-in example |
+| [city-chapter-playbook.md](city-chapter-playbook.md) | how to run a community chapter program across many cities |
 
 ## the 4 questions a community report should answer
 1. **are people showing up?** active members, not total members
